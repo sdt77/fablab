@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "430451559138",
+    "project_id": "sniper-858bc",
+    "storage_bucket": "sniper-858bc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:430451559138:android:66dc5261f0b1d8dd966cbb",
+        "android_client_info": {
+          "package_name": "com.fablab.gestion.fablab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5D_xT8D4vlva7YNS6JYnrfo6hfeWGeUE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
